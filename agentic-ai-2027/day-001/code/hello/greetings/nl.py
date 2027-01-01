@@ -1,0 +1,1 @@
+TEMPLATE = "Hallo, {name}!"

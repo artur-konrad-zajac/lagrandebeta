@@ -1,0 +1,14 @@
+# Day 1: run with `uv run run_all.py` (uv creates the environment from uv.lock).
+[project]
+name = "day-001-agent-is-a-loop"
+version = "1.0.0"
+description = "Day 1 of la grande beta: a minimal agent is a loop"
+requires-python = ">=3.9"
+dependencies = ["anthropic==0.121.0"]
+
+[project.optional-dependencies]
+# Only for Google Cloud (Vertex AI) instead of an API key: uv run --extra vertex run_all.py
+vertex = ["anthropic[vertex]==0.121.0"]
+
+[tool.uv]
+package = false

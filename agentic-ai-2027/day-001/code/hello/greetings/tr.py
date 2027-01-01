@@ -1,0 +1,1 @@
+TEMPLATE = "Merhaba, {name}!"
