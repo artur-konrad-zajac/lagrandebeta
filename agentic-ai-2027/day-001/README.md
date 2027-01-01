@@ -119,8 +119,8 @@ Never paste the key into a file in this folder or into a chat.
 - Day 6: the token snowball, measured.
 
 ## Sources
-- Erik Schluntz, Barry Zhang (Anthropic), *Building effective agents*: https://www.anthropic.com/research/building-effective-agents
-- Lilian Weng, *LLM Powered Autonomous Agents*: https://lilianweng.github.io/posts/2023-06-23-agent/
+- [Erik Schluntz](https://www.linkedin.com/in/erik-schluntz-530a9053/), [Barry Zhang](https://www.linkedin.com/in/barry-z) (Anthropic), *Building effective agents*: https://www.anthropic.com/research/building-effective-agents
+- [Lilian Weng](https://www.linkedin.com/in/lilianweng/), *LLM Powered Autonomous Agents*: https://lilianweng.github.io/posts/2023-06-23-agent/
 
 ---
 Learning in public, not teaching: a personal project on my own time, not connected to my employer. All code, text and visuals are generated with AI (Claude, Gemini) under my direction and may contain mistakes; nothing here is guaranteed.
