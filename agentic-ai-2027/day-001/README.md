@@ -30,10 +30,12 @@ model decision, so they can be analysed by a script. Colours switch off when out
 ## Setup
 | Item | Value |
 |---|---|
-| Needs | [uv](https://docs.astral.sh/uv/) (it fetches Python and the one package `anthropic`), or Python 3.9+ with pip |
+| Needs | [uv](https://docs.astral.sh/uv/) (it fetches Python and the one package `anthropic`), or Python 3.10+ with pip |
 | Model | `claude-sonnet-5-6` by default; set `MODEL` to try another |
 | Auth | `ANTHROPIC_API_KEY` in the current shell only, from a key with a low monthly spend limit; or Google Cloud (below) |
 | Record | Python version, `anthropic` version (`uv pip show anthropic`), model id, date |
+
+Updated on 2 January 2027: `uv.lock` now pins newer versions of helper packages (anyio, cryptography, requests, urllib3) with security fixes, and the minimum Python is 3.10 (3.9 gets no more fixes). `anthropic` is still 0.121.0, the version used for the run.
 | Cost | a few cents: my five runs used about 23,000 input tokens in total |
 
 Never paste the key into a file in this folder or into a chat.
