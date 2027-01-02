@@ -1,6 +1,6 @@
 # la grande beta
 
-**Where agent loops meet product loops.** A personal project on my own time, not connected to my employer.
+**Where agent loops meet product loops.**
 
 > Learning in public, not teaching: a personal project on my own time, not connected to my employer. All code, text and visuals are generated with AI (Claude, Gemini) under my direction and may contain mistakes; nothing here is guaranteed.
 
