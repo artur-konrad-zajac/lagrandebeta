@@ -1,13 +1,13 @@
 # la grande beta
 
-**Where agent loops meet product loops.**
-
-One small, reproducible AI agent experiment a day for a year. Each day is posted on LinkedIn (#LaGrandeBeta);
-this repo holds what you need to repeat it: the experiment code, its README and the console log of my run.
+**Where agent loops meet product loops.** A personal project on my own time, not connected to my employer.
 
 > Learning in public, not teaching: a personal project on my own time, not connected to my employer. All code, text and visuals are generated with AI (Claude, Gemini) under my direction and may contain mistakes; nothing here is guaranteed.
 
 ## Run a day
+Each day is posted on LinkedIn (#LaGrandeBeta) and on https://lagrandebeta.com; this repo holds what you need to repeat it:
+the experiment code, its README and the console log of my run.
+
 Days live in `agentic-ai-2027/day-NNN/`; each has its own README with the exact commands. Most days use [uv](https://docs.astral.sh/uv/):
 
 ```
